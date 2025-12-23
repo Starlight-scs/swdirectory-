@@ -15,7 +15,7 @@ export function ClockCard() {
   if (!mounted) return null; // <-- avoid rendering server value
 
   return (
-    <div className="flex flex-col items-center justify-center p-4 text-white">
+    <div className="flex flex-col items-center justify-center p-2 text-white">
       <p className="text-5xl font-mono tracking-tight">
         {time.toLocaleTimeString()}
       </p>

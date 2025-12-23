@@ -6,42 +6,71 @@ import WeatherCard from '@/app/components/WeatherCard';
 
 export default function HomePage() {
   return (
-    <div className="flex items-center justify-center w-screen h-screen bg-black text-white overflow-hidden">
-      <main className="flex flex-col h-full w-full md:w-2/3 bg-black border border-neutral-800 rounded-lg shadow-lg overflow-hidden">
-        {/* CLOCK SECTION */}
-        <div className="flex flex-col items-center justify-center flex-[2] border-b border-neutral-800 p-4">
-          <div className="h-full w-[85%] flex items-center justify-center border border-neutral-700 rounded-lg bg-neutral-900/20">
-            <div className="text-5xl md:text-6xl font-bold">
+    <main className="w-screen h-screen bg-black text-white overflow-hidden md:flex md:items-center md:justify-center">
+      {/* MOBILE */}
+      <div className="h-full w-full p-2 grid grid-rows-[auto_1fr_auto] gap-2 md:hidden">
+        <div className="grid grid-cols-2 gap-2">
+          <div className="border border-neutral-700 rounded-lg bg-neutral-900/20 px-2 py-1 flex items-start">
+            <div className="text-3xl font-bold leading-none">
+              <ClockCard />
+            </div>
+          </div>
+
+          <div className="border border-neutral-700 rounded-lg bg-neutral-900/20 p-2 overflow-hidden">
+            <WeatherCard />
+          </div>
+        </div>
+
+        <div className="border border-neutral-700 rounded-lg bg-neutral-900/20 overflow-hidden">
+          <CalendarPanel />
+        </div>
+
+        <img
+          src="/132%20S%20Water%20St%20Screen_2.png"
+          alt="132 S Water St building"
+          className="h-[28vh] w-full border border-neutral-700 rounded-lg bg-neutral-900/20 object-contain"
+        />
+      </div>
+
+      {/* DESKTOP */}
+      <div
+        className="
+          hidden md:flex h-full w-full md:w-2/3 md:max-w-5xl
+          flex-col border border-neutral-800 rounded-lg shadow-lg overflow-hidden
+        "
+      >
+        {/* CLOCK */}
+        <div className="flex-[2] border-b border-neutral-800 p-3 md:p-4 flex items-center justify-center">
+          <div className="h-full w-full md:w-[90%] border border-neutral-700 rounded-lg bg-neutral-900/20 flex items-center justify-center">
+            <div className="text-5xl lg:text-6xl font-bold">
               <ClockCard />
             </div>
           </div>
         </div>
 
-        {/* CALENDAR SECTION */}
-        <div className="flex flex-col items-center justify-center flex-[3] border-b border-neutral-800 p-4">
-          <div className="h-full w-[90%] flex items-center justify-center border border-neutral-700 rounded-lg bg-neutral-900/20 overflow-hidden">
+        {/* CALENDAR */}
+        <div className="flex-[3] border-b border-neutral-800 p-3 md:p-4 lg:p-6">
+          <div className="h-full w-full border border-neutral-700 rounded-lg bg-neutral-900/20 overflow-hidden">
             <CalendarPanel />
           </div>
         </div>
 
-        {/* WEATHER SECTION */}
-        <div className="flex flex-col items-center justify-center flex-[2] border-b border-neutral-800 p-4">
-          <div className="h-full w-[85%] flex items-center justify-center border border-neutral-700 rounded-lg bg-neutral-900/20 p-4">
+        {/* WEATHER */}
+        <div className="flex-[2] border-b border-neutral-800 p-3 md:p-4 lg:p-6">
+          <div className="h-full w-full border border-neutral-700 rounded-lg bg-neutral-900/20 p-3 md:p-4 overflow-hidden">
             <WeatherCard />
           </div>
         </div>
 
-        {/* MAP SECTION — LARGEST */}
-        <div className="flex flex-col items-center justify-center flex-[5] p-4">
-          <div className="h-full w-[90%] flex items-center justify-center border border-neutral-700 rounded-lg bg-neutral-900/20 p-4 overflow-hidden">
-            <img
-              src="/132%20S%20Water%20St%20Screen_2.png"
-              alt="132 S Water St building"
-              className="h-full w-full object-contain"
-            />
-          </div>
+        {/* MAP */}
+        <div className="flex-[5] p-3 md:p-4 lg:p-6">
+          <img
+            src="/132%20S%20Water%20St%20Screen_2.png"
+            alt="132 S Water St building"
+            className="h-full w-full border border-neutral-700 rounded-lg bg-neutral-900/20 object-contain"
+          />
         </div>
-      </main>
-    </div>
+      </div>
+    </main>
   );
 }
