@@ -65,7 +65,7 @@ export default function HomePage() {
         {/* MAP */}
         <div className="flex-[5] p-3 md:p-4 lg:p-6">
           <img
-            src="/132%20S%20Water%20St%20Screen_2.png"
+            src="/thumbnail_Floor%20Plan%20Directory_1.png"
             alt="132 S Water St building"
             className="h-full w-full border border-neutral-700 rounded-lg bg-neutral-900/20 object-contain"
           />
