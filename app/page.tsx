@@ -33,12 +33,7 @@ export default function HomePage() {
       </div>
 
       {/* DESKTOP */}
-      <div
-        className="
-          hidden md:flex h-full w-full md:w-2/3 md:max-w-5xl
-          flex-col border border-neutral-800 rounded-lg shadow-lg overflow-hidden
-        "
-      >
+      <div className="hidden h-full w-full flex-col overflow-hidden rounded-lg border border-neutral-800 shadow-lg md:flex md:w-2/3 md:max-w-5xl">
         {/* CLOCK */}
         <div className="flex-[2] border-b border-neutral-800 p-3 md:p-4 flex items-center justify-center">
           <div className="h-full w-full md:w-[90%] border border-neutral-700 rounded-lg bg-neutral-900/20 flex items-center justify-center">
@@ -65,8 +60,8 @@ export default function HomePage() {
         {/* MAP */}
         <div className="flex-[5] p-3 md:p-4 lg:p-6">
           <img
-            src="/thumbnail_Floor%20Plan%20Directory_1.png"
-            alt="132 S Water St building"
+            src="/321_S Water Floor plan.png"
+            alt="321 S Water floor plan"
             className="h-full w-full border border-neutral-700 rounded-lg bg-neutral-900/20 object-contain"
           />
         </div>

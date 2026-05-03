@@ -1,10 +1,21 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Calendar } from "@/components/ui/calendar";
 
 export default function CalendarPanel() {
-  const [date, setDate] = useState<Date | undefined>(new Date());
+  const [date, setDate] = useState<Date | undefined>();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    const today = new Date();
+    setDate(today);
+    setMounted(true);
+  }, []);
+
+  if (!mounted) {
+    return <div className="h-full w-full" />;
+  }
 
   return (
     <div className="h-full w-full flex flex-col text-white">
